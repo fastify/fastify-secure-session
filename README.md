@@ -168,7 +168,7 @@ fastify.post('/clear-session', (request, reply) => {
 
 - Although the example reads the key from a file on disk, it is poor practice when it comes to security. Ideally, you should store secret/keys in a key management service like Vault, KMS, or something similar and read them at run-time.
 - Use `httpOnly` session cookie for all production purposes to reduce the risk of session highjacking or XSS.
-- Use `secure: true` (or `secure: 'auto'`) and an appropriate `sameSite` value to further harden the session cookie. See [Cookie security options](#cookie-security-options-secure-samesite-and-the-host--prefix) below.
+- Use `secure: true` (or `secure: 'auto'`) and an appropriate `sameSite` value to further harden the session cookie. See [Cookie security options](#cookie-security-options-secure-samesite-and-the-__host--prefix) below.
 
 ## Using a secret
 
