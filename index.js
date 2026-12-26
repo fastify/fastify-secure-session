@@ -386,7 +386,7 @@ function isBufferKeyLengthInvalid (k) {
 }
 
 module.exports = fp(fastifySecureSession, {
-  fastify: '5.x',
+  fastify: '6.x',
   name: '@fastify/secure-session'
 })
 module.exports.default = fastifySecureSession
